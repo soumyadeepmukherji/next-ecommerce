@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": "MQuoJqlLFsY",
+      "firstName": "test",
+      "lastName": "test",
+      "email": "test@gmail.com",
+      "phone": "9877876544",
+      "role": "customer"
+    },
+    {
+      "id": "bvQIv6UCRGA",
+      "firstName": "soumyadeep",
+      "lastName": "mukherjee",
+      "email": "soumyadeep@mail.com",
+      "phone": "9832144568",
+      "role": "customer"
+    },
+    {
+      "id": "KGSkUXY1JqE",
+      "firstName": "srikanth",
+      "lastName": "mukherjee",
+      "email": "srikanth.m@j.in",
+      "phone": "9982124367",
+      "password": "Srikanth@123",
+      "role": "customer"
+    },
+    {
+      "id": "Ih008SxiJQI",
+      "firstName": "Test",
+      "lastName": "test",
+      "email": "test@hmail.com",
+      "phone": "9855342136",
+      "password": "Test@123",
+      "role": "customer"
+    },
+    {
+      "id": "boLY4NK6vy4",
+      "firstName": "kunal",
+      "lastName": "banerjee",
+      "email": "kunal@gmail.com",
+      "phone": "7898543567",
+      "password": "Kunal@999",
+      "role": "customer"
+    },
+    {
+      "id": "-wypcA3Vqvg",
+      "firstName": "dipanjon",
+      "lastName": "roy",
+      "email": "dip@rmail.com",
+      "phone": "9807654321",
+      "password": "Dip@1234",
+      "role": "customer"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Wireless Headphones",
+      "description": "Comfortable wireless headphones with clear sound and deep bass.",
+      "price": 2499,
+      "category": "Electronics",
+      "image": "https://placehold.co/600x400?text=Headphones",
+      "stock": 25,
+      "rating": 4.5
+    },
+    {
+      "id": "2",
+      "title": "Smart Watch",
+      "description": "Smart watch with fitness tracking and notifications.",
+      "price": 3999,
+      "category": "Electronics",
+      "image": "https://placehold.co/600x400?text=Smart+Watch",
+      "stock": 18,
+      "rating": 4.2
+    },
+    {
+      "id": "3",
+      "title": "Men's Casual Shoes",
+      "description": "Lightweight everyday casual shoes.",
+      "price": 1799,
+      "category": "Fashion",
+      "image": "https://placehold.co/600x400?text=Shoes",
+      "stock": 30,
+      "rating": 4.1
+    },
+    {
+      "id": "4",
+      "title": "Travel Backpack",
+      "description": "Spacious backpack suitable for travel and everyday use.",
+      "price": 1299,
+      "category": "Accessories",
+      "image": "https://placehold.co/600x400?text=Backpack",
+      "stock": 12,
+      "rating": 4.4
+    }
+  ],
+
+  "$schema": "./node_modules/json-server/schema.json"
+}

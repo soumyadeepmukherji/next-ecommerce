@@ -1,4 +1,4 @@
-import { z } from 'zod';
+import { email, z } from 'zod';
 
 export const registerSchema = z.object({
     firstName: z.string().trim().min(2, 'First name must contain at least 2 characters'),
@@ -17,4 +17,11 @@ export const registerSchema = z.object({
     path: ['confirmPassword'],
 })
 
+export const loginSchema = z.object({
+    email: z.string().trim().email('Please enter valid email ID'),
+    password: z.string().min(1, 'Password is required')
+})
+
 export type RegisterFormValues = z.infer<typeof registerSchema>
+
+export type LoginFormValues = z.infer<typeof loginSchema>

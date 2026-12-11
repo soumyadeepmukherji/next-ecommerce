@@ -9,8 +9,10 @@ import { useState } from 'react'
 import { registerUser } from '../services/auth.service'
 import { Visibility, VisibilityOff } from '@mui/icons-material'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 
 export default function RegisterForm() {
+    const router = useRouter()
     const [serverMessage, setServerMessage] = useState('')
     const [success, setSuccess] = useState(false)
     const [showPassword, setShowPassword] = useState(false)
@@ -45,6 +47,7 @@ export default function RegisterForm() {
 
             if(response.success){
                 reset()
+                router.replace('/login')
             }
         }
 
@@ -67,6 +70,7 @@ export default function RegisterForm() {
         >
             <Typography variant="h4" gutterBottom sx={{fontWeight: 400}} >Create Account</Typography>
 
+       
             <Typography color='text.secondary' sx={{mb:3}} >Register to get started with Next Commerce.</Typography>
 
             {serverMessage && (

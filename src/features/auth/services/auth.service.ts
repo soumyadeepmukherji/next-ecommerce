@@ -1,14 +1,14 @@
-import { Phone } from "@mui/icons-material";
+import { apiService } from "@/services/api/api.service";
 import { AuthResponse,RegisterRequest } from "../types/auth.types";
 
-const STORAGE_KEY = 'next-commerce-users';
 
 export async function registerUser(data:RegisterRequest): Promise<AuthResponse> {
     await new Promise((resolve) => setTimeout(resolve,1000))
 
-    const storedUsers = localStorage.getItem(STORAGE_KEY);
 
-    const users = storedUsers ? JSON.parse(storedUsers) : [];
+    const users = await apiService.get('/users')
+
+    console.log(users)
 
     const existingUser = users.find((user: {email: string}) => user.email.toLocaleLowerCase() === data.email.toLocaleLowerCase())
 
@@ -25,12 +25,11 @@ export async function registerUser(data:RegisterRequest): Promise<AuthResponse> 
         lastName: data.lastName,
         email: data.email,
         phone: data.phone,
+        password: data.password,
         role: 'customer'  as const
     }
 
-    users.push(newUser)
-
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(users))
+    apiService.post('/users',newUser)
 
     return{
         success: true,
