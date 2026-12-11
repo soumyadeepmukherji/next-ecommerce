@@ -56,6 +56,7 @@
   "products": [
     {
       "id": "1",
+      "slug": "wireless-headphone",
       "title": "Wireless Headphones",
       "description": "Comfortable wireless headphones with clear sound and deep bass.",
       "price": 2499,
@@ -66,6 +67,7 @@
     },
     {
       "id": "2",
+      "slug": "smart-watch",
       "title": "Smart Watch",
       "description": "Smart watch with fitness tracking and notifications.",
       "price": 3999,
@@ -76,6 +78,7 @@
     },
     {
       "id": "3",
+      "slug": "mens-casual-shoes",
       "title": "Men's Casual Shoes",
       "description": "Lightweight everyday casual shoes.",
       "price": 1799,
@@ -86,6 +89,7 @@
     },
     {
       "id": "4",
+      "slug": "travel-backpack",
       "title": "Travel Backpack",
       "description": "Spacious backpack suitable for travel and everyday use.",
       "price": 1299,
